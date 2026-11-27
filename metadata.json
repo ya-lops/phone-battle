@@ -1,0 +1,6 @@
+{
+  "name": "Битва кнопочных",
+  "description": "Ретро-турнир на выбывание среди легендарных кнопочных телефонов: 20 раундов, настоящие фото устройств, логотипы брендов и ностальгический звук.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
